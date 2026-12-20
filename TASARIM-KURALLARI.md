@@ -1,7 +1,8 @@
 # Tasarım Kuralları (Serdar'ın onayladıkları)
 
 ## Görünüm
-- Pastel suluboya paleti: pembe, lavanta, bebek mavisi, mint, açık sarı — canlı/doygun, soluk değil; neon yok.
+- Renk paleti (2026-12-19'da kullanıcının gönderdiği şehir illüstrasyonu baz alındı): mercan/sıcak pembe, turkuaz, gök mavisi, güneş sarısı, şeftali, nane/palmiye yeşili, lavanta vurgu — doygun ve neşeli yaz renkleri; suluboya/defter hissi içinde, neon yok.
+- Minimalist doz (örnek 1): düzenler sade, süs seyrek, bol boşluk; renkler canlı kalır.
 - Siyah ince konturlar, altın ışıltılar; defter çizgileri ve defter yazısı (başlıklar Patrick Hand, gövde Nunito).
 - Doku telefonda GÖRÜNÜR olacak (pastel boya patlamış hissi).
 
